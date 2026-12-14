@@ -5,7 +5,10 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(package-selected-packages
-   '(vterm eterm-256color flycheck company dap-mode lsp-ui lsp-mode magit counsel-projectile projectile helpful which-key counsel ivy-rich ivy doom-themes doom-modeline evil-surround evil-commentary evil-collection evil general all-the-icons)))
+   '(all-the-icons company counsel-projectile dap-mode doom-modeline
+		   doom-themes eterm-256color evil-collection
+		   evil-commentary evil-surround flycheck general
+		   helpful ivy-rich lsp-ui magit nim-mode vterm)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.

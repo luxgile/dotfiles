@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (setq inhibit-startup-screen t)
 (setq custom-file (locate-user-emacs-file "custom.el"))
 (setq backup-directory-alist '(("." . "~/.config/emacs/backups")))
@@ -195,6 +196,8 @@
 
 (use-package lsp-ui
   :hook (lsp-mode . lsp-ui-mode))
+
+(use-package nim-mode)
 
 ;; LSP DAP
 (use-package dap-mode

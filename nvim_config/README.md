@@ -1,0 +1,2 @@
+# Luxgile Neovim Config
+
